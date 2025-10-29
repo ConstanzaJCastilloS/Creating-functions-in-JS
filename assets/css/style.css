@@ -1,0 +1,24 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cuadroUno{ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 10dvh;
+    width: 20dvh;
+    border: solid violet;
+    font-size: xx-large;
+    font-weight: bolder;
+}
